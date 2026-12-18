@@ -48,7 +48,7 @@ dotnet build src/SSHServerShutdown.sln -c Release
 There are no tests, so there is nothing to run with `dotnet test`. A behaviour change is verified
 by starting the published executable and looking at the console output, not by a test run.
 
-- Single target framework `net10.0-windows` in the single project, no multi-targeting.
+- Single target framework `net11.0-windows` in the single project, no multi-targeting.
   `RuntimeIdentifiers` is `win-x64` and the publish in `Setup/build-setup-files.bat` is self
   contained, so the target machine needs no installed .NET runtime. Check that with the
   published `SSHServerShutdown.runtimeconfig.json`: it has to list `includedFrameworks`, a
